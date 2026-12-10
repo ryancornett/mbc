@@ -57,7 +57,6 @@ async function populateServiceInfo() {
         <p><i>Opening Scripture</i>: <span style="font-weight:bold;">${serviceInfo.details.openingScripture}</span></p>
         <p><i>Call to Worship</i>: <span style="font-weight:bold;">${serviceInfo.details.callToWorship}</span></p>
         <p><i>Song of Fellowship</i>: <span style="font-weight:bold;">${serviceInfo.details.fellowshipSong}</span></p>
-        <p><i>Responsive Reading</i>: <span style="font-weight:bold;">${serviceInfo.details.responsiveReading}</span></p>
         <p><i>${thirdSongType}</i>: <span style="font-weight:bold;">${serviceInfo.details.thirdSong}</span></p>
         ${fourthSongString}`;
 
@@ -66,12 +65,12 @@ async function populateServiceInfo() {
     }
 
     htmlString += 
-    `<p><i>Sermon Title</i>: <span style="font-weight:bold;">${serviceInfo.details.sermonTitle}</span></p>
+    `<p><i>Sermon</i>: <span style="font-weight:bold;">${serviceInfo.details.sermonTitle}</span></p>
     <p><i>Sermon Text</i>: <span style="font-weight:bold;">${serviceInfo.details.sermonText}</span></p>
     <p><i>Song of Response</i>: <span style="font-weight:bold;">${serviceInfo.details.songOfResponse}</span></p>`;
 
     if (serviceInfo.details.theLordsSupper) {
-        htmlString += `<p><i>The Lord's Supper</i>: <span style="font-weight:bold;">The Lord's Supper</span></p>`;
+        htmlString += `<p><i>Church Ordinance</i>: <span style="font-weight:bold;">The Lord's Supper</span></p>`;
     }
 
     htmlString += 
