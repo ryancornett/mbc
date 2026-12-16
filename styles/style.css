@@ -806,6 +806,7 @@ footer > .row-2 > iframe {
     margin-top: 1rem;
     display: flex;
     justify-content: space-around;
+    gap: 0.5rem;
   }
 
   #social-media-icons-links {
